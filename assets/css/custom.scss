@@ -1,0 +1,125 @@
+---
+---
+
+// 自定义变量
+$primary-color: #2c3e50;
+$accent-color: #3498db;
+$light-bg: #f8f9fa;
+$text-color: #333;
+$link-color: #2980b9;
+
+// 全局样式
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: $text-color;
+  margin: 0;
+  background-color: #fff;
+}
+
+.wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+// 导航栏样式
+.site-header {
+  background-color: $primary-color;
+  color: white;
+  padding: 15px 0;
+  margin-bottom: 30px;
+}
+
+.site-header .wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-title {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.site-nav a {
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.site-nav a:hover {
+  color: white;
+}
+
+// 文章列表样式
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+
+.post-list li {
+  margin-bottom: 25px;
+  padding: 15px;
+  background-color: $light-bg;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.post-link {
+  font-size: 1.3em;
+  color: $link-color;
+  text-decoration: none;
+}
+
+.post-link:hover {
+  text-decoration: underline;
+}
+
+.post-date {
+  color: #666;
+  font-size: 0.9em;
+}
+
+// 文章详情页样式
+.post {
+  margin-bottom: 40px;
+}
+
+.post-header {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+}
+
+.post-title {
+  font-size: 2em;
+  color: $primary-color;
+  margin: 0 0 10px;
+}
+
+.post-meta {
+  color: #666;
+  font-size: 0.95em;
+}
+
+.post-content {
+  font-size: 1.1em;
+}
+
+.post-content h2 {
+  color: $primary-color;
+  margin-top: 30px;
+}
+
+// 页脚样式
+.site-footer {
+  background-color: $light-bg;
+  padding: 20px 0;
+  margin-top: 50px;
+  text-align: center;
+  color: #666;
+  font-size: 0.9em;
+}
